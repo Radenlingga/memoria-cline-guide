@@ -1,0 +1,56 @@
+{
+  "type": "memoria-receipt",
+  "receipt_version": 1,
+  "memory_id": "mem-f40a65fc8df61135cd49bbe0c162a8ed",
+  "version": 1,
+  "status": "anchored",
+  "status_detail": "On chain: the batch's Merkle root is posted in the transaction below.",
+  "signed_content": "memoria-memory-v1|{\"account\":\"radenlingga\",\"agent_id\":\"main\",\"confidence\":\"high\",\"created_at\":\"2026-12-22T08:42:24+00:00\",\"id\":\"mem-f40a65fc8df61135cd49bbe0c162a8ed\",\"note\":\"The deploy freeze starts on Friday.\",\"reason\":\"Bounty guide test, team decision in standup.\",\"topic\":\"ops/deploy-freeze\",\"updated_at\":null,\"updated_by\":null}",
+  "content_sha256": "4ee93284f20184c3d5f24bd222fa9a534140507ca410db1c45e212960192530b",
+  "server_signature": {
+    "algorithm": "ed25519",
+    "signed_by": "radenlingga/main",
+    "public_key": "7BYAX9W14VjHbyWNV9LF_iCzX4AGRHSWM2tUOE68d8c",
+    "signature": "F-MWuedsIGg3ZcrjtsvamajXTLbqKdmLkf3V0xnidlY3NNQqMJtupTz4R7b1og-Fdc7Dlc7x0KQF7fkc_h24Cg",
+    "signed_at": "2026-12-22T08:42:24+00:00"
+  },
+  "wallet_signature": null,
+  "leaf": {
+    "salt": "0x1044ad0950e6701bafae6a47ba4a0cc16d23363e83d26303273fde5d3724c57d",
+    "data": {
+      "v": 1,
+      "seq": 101,
+      "kind": "version",
+      "memory_id": "mem-f40a65fc8df61135cd49bbe0c162a8ed",
+      "version": 1,
+      "at": "2026-12-22T08:42:24+00:00",
+      "content_sha256": "4ee93284f20184c3d5f24bd222fa9a534140507ca410db1c45e212960192530b",
+      "server_signature": "f-mwuedsigg3zcrjtsvamajxtlbqkdmlkf3v0xnidly3nnqqmjtuptz4r7b1og-fdc7dlc7x0kqf7fkc_h24cg",
+      "wallet_signature": ""
+    },
+    "hash": "0xa94939639dfb38bd0976a43413940bed5b19d7fd9c0ead6d5f9a66c7353f3d29"
+  },
+  "anchor": {
+    "batch": 4,
+    "root": "0xa94939639dfb38bd0976a43413940bed5b19d7fd9c0ead6d5f9a66c7353f3d29",
+    "previous_root": "0x8d9fe97e42a3a4790afebf7d6fb0ba5feba4c12e6ec93b82e8130e9e7ce2fc1f",
+    "first_seq": 101,
+    "last_seq": 101,
+    "count": 1,
+    "index": 0,
+    "proof": [],
+    "posts": [
+      {
+        "network": "robinhood",
+        "label": "Robinhood Chain",
+        "chain_id": 4663,
+        "contract": "0x5448de534d32f4db91cbada42b6971290e9298aa",
+        "status": "posted",
+        "tx": "0xfb110a4fdb64e267d87d9f4b158014e1f0e8f873e707b3979313ef7f6c66d3df",
+        "block": 143987828,
+        "explorer": "https://robinhoodchain.blockscout.com/tx/0xfb110a4fdb64e267d87d9f4b158014e1f0e8f873e707b3979313ef7f6c66d3df"
+      }
+    ]
+  },
+  "how_to_verify": "Keep this receipt. Check it without Memoria with `python receipts.py verify <file>` or `memoria-agent receipt verify <file>`: the content hash, the signatures, the leaf, the Merkle proof and the root on chain."
+}
